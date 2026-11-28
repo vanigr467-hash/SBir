@@ -1,0 +1,26 @@
+/* Page-level styling: hides Streamlit chrome, paints the dreamy background */
+#MainMenu, footer, header[data-testid="stHeader"], [data-testid="stToolbar"],
+[data-testid="stDecoration"], [data-testid="stSidebar"], [data-testid="collapsedControl"] { display:none !important; }
+.stApp { background:
+   radial-gradient(900px 600px at 10% 0%, #ffe3ec 0%, transparent 60%),
+   radial-gradient(900px 700px at 100% 20%, #e6dcff 0%, transparent 60%),
+   radial-gradient(900px 700px at 0% 100%, #ffe6d6 0%, transparent 60%),
+   linear-gradient(160deg,#fff5f8,#f6ecff 50%,#fff1e8) !important;
+   background-attachment: fixed !important; }
+.block-container { max-width: 1080px !important; padding: 1.2rem 1rem 6rem !important; }
+[data-testid="stVerticalBlock"] { gap: .4rem !important; }
+iframe { border:0 !important; width:100% !important; display:block; color-scheme:normal; }
+html { scroll-behavior: smooth; }
+
+/* the hidden bridge button (the gift box clicks it for you) */
+.st-key-enter_btn { position:absolute !important; left:-9999px; top:0; opacity:0; }
+body.show-enter .st-key-enter_btn { position:static !important; opacity:1; text-align:center; }
+
+/* replay + other real buttons */
+.stButton > button { border:0; border-radius:999px; padding:.8rem 1.8rem; font-size:1.05rem; font-weight:600;
+  color:#fff; background:linear-gradient(135deg,#f08fb0,#b79cf0); box-shadow:0 8px 26px rgba(214,120,170,.4);
+  transition: transform .25s, box-shadow .25s; }
+.stButton > button:hover { transform: translateY(-2px) scale(1.03); box-shadow:0 12px 34px rgba(214,120,170,.55); color:#fff; }
+.st-key-replay_btn, .st-key-enter_btn { display:flex; justify-content:center; }
+.owner-note { color:#8a5a78; font-size:.9rem; }
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }

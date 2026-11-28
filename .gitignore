@@ -1,0 +1,16 @@
+# Personal photographs
+assets/photos/
+assets/animations/
+assets/music/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.venv/
+venv/
+.env
+
+# Temporary files
+.streamlit/
